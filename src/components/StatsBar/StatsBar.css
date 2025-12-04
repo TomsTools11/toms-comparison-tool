@@ -1,0 +1,108 @@
+.stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  padding: var(--space-md) 0;
+}
+
+.stats-bar__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  min-width: 100px;
+  flex: 1;
+  transition: all var(--transition-fast);
+}
+
+.stats-bar__stat:hover {
+  border-color: var(--color-border-hover);
+  transform: translateY(-2px);
+}
+
+.stats-bar__value {
+  font-family: var(--font-display);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.stats-bar__value--text {
+  font-size: var(--font-size-base);
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stats-bar__label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  text-align: center;
+}
+
+/* Color Variants */
+.stats-bar__stat--blue {
+  border-color: rgba(64, 126, 201, 0.3);
+  background: linear-gradient(135deg, rgba(64, 126, 201, 0.1) 0%, transparent 100%);
+}
+
+.stats-bar__stat--blue .stats-bar__value {
+  color: var(--color-blue-primary);
+}
+
+.stats-bar__stat--green {
+  border-color: rgba(68, 131, 97, 0.3);
+  background: linear-gradient(135deg, rgba(68, 131, 97, 0.1) 0%, transparent 100%);
+}
+
+.stats-bar__stat--green .stats-bar__value {
+  color: var(--color-success);
+}
+
+.stats-bar__stat--gold {
+  border-color: rgba(255, 215, 0, 0.3);
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, transparent 100%);
+}
+
+.stats-bar__stat--gold .stats-bar__value {
+  color: var(--color-badge-leader);
+}
+
+.stats-bar__stat--purple {
+  border-color: rgba(138, 92, 246, 0.3);
+  background: linear-gradient(135deg, rgba(138, 92, 246, 0.1) 0%, transparent 100%);
+}
+
+.stats-bar__stat--purple .stats-bar__value {
+  color: #8a5cf6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stats-bar {
+    gap: var(--space-sm);
+  }
+
+  .stats-bar__stat {
+    min-width: 80px;
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .stats-bar__value {
+    font-size: var(--font-size-xl);
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-bar__stat {
+    flex: 1 1 45%;
+  }
+}

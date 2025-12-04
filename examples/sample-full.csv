@@ -1,0 +1,6 @@
+name,description,url,performance,reliability,ease_of_use,value,api_access,sso,mobile_app,highlights,cons,ideal_for,accent_color,badge_type,badge_text
+Notion,All-in-one workspace combining notes wikis and project management,https://notion.so,4,5,5,4,true,true,true,"Flexible blocks,Great templates,Team collaboration","Slow on large databases,Complex pricing",Teams and personal knowledge,407EC9,leader,Market Leader
+Obsidian,Powerful knowledge base built on local markdown files,https://obsidian.md,5,5,3,5,true,false,true,"Local-first,Plugin ecosystem,Graph view","Steep learning curve,Mobile limited",Power users and developers,8B5CF6,popular,Most Popular
+Roam Research,Networked thought tool with bidirectional links,https://roamresearch.com,4,4,3,3,true,false,partial,"Unique outliner,Daily notes,Block references","Expensive,Web only",Researchers and writers,E9A820,rising,Rising Star
+Craft,Beautiful native documents with inline tools,https://craft.do,5,5,5,4,false,true,true,"Native performance,Beautiful design,Apple integration",Apple ecosystem only,Apple users and designers,448361,custom,Editor's Choice
+Logseq,Open source outliner for privacy-focused users,https://logseq.com,4,4,4,5,true,false,true,"Open source,Local-first,Plugin support",Smaller community,Privacy-focused users,4ECDC4,,

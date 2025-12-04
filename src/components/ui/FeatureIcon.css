@@ -1,0 +1,47 @@
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  font-weight: var(--font-weight-bold);
+  transition: transform var(--transition-fast);
+}
+
+.feature-icon:hover {
+  transform: scale(1.1);
+}
+
+/* Values */
+.feature-icon--yes {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.feature-icon--partial {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.feature-icon--no {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+}
+
+/* Sizes */
+.feature-icon--sm {
+  width: 20px;
+  height: 20px;
+  font-size: 10px;
+}
+
+.feature-icon--md {
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+}
+
+.feature-icon--lg {
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+}

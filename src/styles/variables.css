@@ -1,0 +1,148 @@
+/* ComparePro Dashboard - Design System Variables */
+/* Tom Panos Dark Theme */
+
+:root {
+  /* ===== COLOR PALETTE ===== */
+
+  /* Background Colors */
+  --color-bg-primary: #191919;
+  --color-bg-secondary: #202020;
+  --color-bg-elevated: #2a2a2a;
+  --color-bg-hover: #333333;
+  --color-bg-active: #3a3a3a;
+
+  /* Text Colors */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #EDEEEE;
+  --color-text-muted: #A7A39A;
+  --color-text-disabled: #666666;
+
+  /* Brand Colors */
+  --color-blue-primary: #407EC9;
+  --color-blue-hover: #5092dd;
+  --color-blue-active: #3670b5;
+  --color-blue-muted: rgba(64, 126, 201, 0.15);
+
+  /* Status Colors */
+  --color-success: #448361;
+  --color-success-bg: rgba(68, 131, 97, 0.15);
+  --color-warning: #D9730D;
+  --color-warning-bg: rgba(217, 115, 13, 0.15);
+  --color-error: #D44E49;
+  --color-error-bg: rgba(212, 78, 73, 0.15);
+  --color-info: #407EC9;
+  --color-info-bg: rgba(64, 126, 201, 0.15);
+
+  /* Badge Colors */
+  --color-badge-leader: #FFD700;
+  --color-badge-popular: #FF6B6B;
+  --color-badge-rising: #4ECDC4;
+  --color-badge-custom: #407EC9;
+
+  /* Border Colors */
+  --color-border: #333333;
+  --color-border-hover: #444444;
+  --color-border-focus: #407EC9;
+
+  /* ===== TYPOGRAPHY ===== */
+
+  /* Font Families */
+  --font-display: 'Red Hat Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+
+  /* Font Sizes - Fluid Typography */
+  --font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --font-size-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
+  --font-size-base: clamp(1rem, 0.925rem + 0.375vw, 1.125rem);
+  --font-size-lg: clamp(1.125rem, 1rem + 0.625vw, 1.375rem);
+  --font-size-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.625rem);
+  --font-size-2xl: clamp(1.5rem, 1.25rem + 1.25vw, 2.25rem);
+  --font-size-3xl: clamp(1.875rem, 1.5rem + 1.875vw, 3rem);
+  --font-size-4xl: clamp(2.25rem, 1.75rem + 2.5vw, 4rem);
+
+  /* Font Weights */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Line Heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+
+  /* ===== SPACING SCALE ===== */
+  --space-xs: 0.25rem;   /* 4px */
+  --space-sm: 0.5rem;    /* 8px */
+  --space-md: 1rem;      /* 16px */
+  --space-lg: 1.5rem;    /* 24px */
+  --space-xl: 2rem;      /* 32px */
+  --space-2xl: 3rem;     /* 48px */
+  --space-3xl: 4rem;     /* 64px */
+  --space-4xl: 6rem;     /* 96px */
+
+  /* ===== BORDER RADIUS ===== */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* ===== SHADOWS ===== */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 20px rgba(64, 126, 201, 0.3);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.25);
+  --shadow-card-hover: 0 8px 30px rgba(0, 0, 0, 0.35);
+
+  /* ===== TRANSITIONS ===== */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  /* ===== Z-INDEX SCALE ===== */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+  --z-toast: 800;
+
+  /* ===== LAYOUT ===== */
+  --container-max: 1400px;
+  --container-padding: clamp(1rem, 5vw, 3rem);
+  --header-height: 80px;
+  --sidebar-width: 280px;
+
+  /* ===== CARD DIMENSIONS ===== */
+  --card-min-width: 280px;
+  --card-max-width: 400px;
+  --card-padding: var(--space-lg);
+
+  /* ===== BREAKPOINTS (for reference in media queries) ===== */
+  /* sm: 640px, md: 768px, lg: 1024px, xl: 1280px, 2xl: 1536px */
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-base: 0ms;
+    --transition-slow: 0ms;
+    --transition-bounce: 0ms;
+  }
+}

@@ -1,0 +1,100 @@
+.floating-indicator {
+  position: fixed;
+  bottom: var(--space-xl);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-fixed);
+  animation: slideUp var(--transition-slow) ease-out;
+}
+
+.floating-indicator__content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: var(--space-sm) var(--space-md);
+  box-shadow: var(--shadow-xl);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.floating-indicator__count {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.floating-indicator__button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  background: var(--color-blue-primary);
+  color: var(--color-text-primary);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.floating-indicator__button:hover {
+  background: var(--color-blue-hover);
+  transform: translateY(-2px);
+}
+
+.floating-indicator__arrow {
+  width: 16px;
+  height: 16px;
+  animation: bounce 1.5s ease-in-out infinite;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .floating-indicator {
+    animation: none;
+  }
+
+  .floating-indicator__arrow {
+    animation: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .floating-indicator {
+    left: var(--space-md);
+    right: var(--space-md);
+    transform: none;
+    bottom: var(--space-md);
+  }
+
+  .floating-indicator__content {
+    width: 100%;
+    justify-content: space-between;
+    border-radius: var(--radius-lg);
+  }
+}

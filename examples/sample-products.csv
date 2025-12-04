@@ -1,0 +1,6 @@
+name,description,url,performance,reliability,support,pricing,api_access,sso,analytics,highlights,cons,ideal_for,badge_type,badge_text
+Stripe,Payment processing platform for internet businesses,https://stripe.com,5,5,4,4,true,true,true,"Developer-friendly,Global coverage,Extensive docs","Complex pricing,US-centric",Tech companies and startups,leader,Industry Leader
+PayPal,Widely accepted payment solution with buyer protection,https://paypal.com,4,4,3,4,true,true,true,"Brand recognition,Easy setup,Buyer protection","Account freezes,Fee structure",Small businesses,popular,Most Trusted
+Square,Point-of-sale and payment solutions for retail,https://squareup.com,4,5,4,5,true,false,true,"Hardware included,Simple pricing,Retail focus",Limited international,Retail and restaurants,,
+Adyen,Enterprise payment platform with unified commerce,https://adyen.com,5,5,4,3,true,true,true,"Enterprise scale,Unified platform,Global reach",Enterprise pricing only,Large enterprises,rising,Enterprise Choice
+Braintree,Full-stack payment platform owned by PayPal,https://braintreepayments.com,4,4,4,4,true,true,true,"PayPal integration,Flexible APIs,Multi-currency",Less modern than Stripe,Growing businesses,,
